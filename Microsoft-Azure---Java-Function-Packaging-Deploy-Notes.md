@@ -2,7 +2,10 @@ It appears that this boils down to creation of a zip file of a similar format to
 
 The files (host and function.json) have references in this area of documentation: https://docs.microsoft.com/en-us/azure/azure-functions/functions-host-json
 
-It appears the zip is an empty host.json at the top (along with all jar dependencies and built jars), and a folder ofr each function name containing a function.json file describing it (pending verification via maven example, as package at least appears to work)
+It appears the zip is an empty host.json at the top (along with project jar dependencies - external dependencies may go in a `lib` folder), and a folder for each function name containing a function.json file describing it (pending verification via maven example, as package at least appears to work)
+
+General doc about that can be found here:
+https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-java
 
 # Original Notes
 
