@@ -1,4 +1,4 @@
-It appears that this boils down to creation of a zip file of a similar format to [here](https://docs.microsoft.com/en-us/azure/azure-functions/deployment-zip-push)
+It appears that this boils down to creation of a zip file of a similar format to (and deployed via the methods specified) [here](https://docs.microsoft.com/en-us/azure/azure-functions/deployment-zip-push)
 
 The files (host and function.json) have references in this area of documentation: https://docs.microsoft.com/en-us/azure/azure-functions/functions-host-json
 
